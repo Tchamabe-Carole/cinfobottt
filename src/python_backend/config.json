@@ -1,0 +1,78 @@
+{
+    "version": "1.0.0",
+    "building_name": "ICT University",
+    "debug": false,
+    "api_port": 5000,
+    "camera_index": 0,
+    "default_language": "en-US",
+    "speech_rate": 150,
+    "speech_volume": 0.8,
+    "dht_type": 22,
+    "sensor_update_interval": 2.0,
+    "proximity_threshold": 400,
+    "proximity_update_interval": 0.1,
+    "servo_pan_pin": 18,
+    "servo_tilt_pin": 19,
+    "vosk_model_path": "/home/Carole/cinfobot/models/vosk-model-small-en-us-0.15",
+    "admin_password": "cinfobot_admin_2024",
+    "emergency_phone": "653922517",
+    "emergency_email": "cmartine104@gmail.com",
+    "emergency_contacts": ["cmartine104@gmail.com"],
+    "proximity_pin": 23,
+    "inactivity_timeout": 5,
+    "camera_servos_enabled": true,
+    "camera_servo_pin_pan": 12,
+    "camera_servo_pin_tilt": 13,
+    "message_queue_enabled": true,
+    "message_queue_port": 5672,
+    "message_queue_host": "localhost",
+    "face_recognition_enabled": true,
+    "face_recognition_model": "hog",
+    "face_database_path": "/home/Carole/cinfobot/data/faces",
+    "temperature_sensor_enabled": true,
+    "temperature_sensor_pin": 4,
+    "temperature_sensor_model": "DHT22",
+  "additional_config": {
+    "sensors": {
+        "dht11": {
+            "pin": 4,
+            "enabled": true
+        },
+        "proximity": {
+            "i2c_address": "0x29",
+            "detection_distance": 200,
+            "enabled": true
+        }
+    },
+    "camera": {
+        "enabled": true,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "facial_recognition": {
+        "enabled": true,
+        "tolerance": 0.45,
+        "min_face_size": 50
+    },
+    "servo": {
+        "enabled": true,
+        "pan_pin": 17,
+        "tilt_pin": 18
+    },
+    "speech": {
+        "enabled": true,
+        "voice_rate": 150,
+        "voice_volume": 0.8,
+        "language": "en"
+    },
+    "display": {
+        "screen_timeout": 30,
+        "brightness": 100
+    },
+    "system": {
+        "debug": false,
+        "log_level": "INFO"
+    }
+  }
+}

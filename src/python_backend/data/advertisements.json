@@ -1,0 +1,12 @@
+[
+  {
+    "id": "default_1",
+    "title": "Welcome to Our Institution",
+    "content": "We provide excellent education and services for all students.",
+    "image_url": "",
+    "duration": 8,
+    "active": true,
+    "created_at": "2025-05-27T12:21:24.355870",
+    "display_order": 0
+  }
+]

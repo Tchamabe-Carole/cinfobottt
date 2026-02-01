@@ -1,0 +1,48 @@
+
+[Unit]
+Description=CinfoBot Guidance and Information Assistant
+After=network.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/cinfobot/src/python_backend
+ExecStart=/usr/bin/python3 main.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+Environment="DISPLAY=:0"
+Environment="XAUTHORITY=/home/pi/.Xauthority"
+# Email for emergency alerts
+Environment="EMERGENCY_EMAIL=tchamabe.martinecarole@ictuniversity.edu.cm"
+# Database location
+Environment="DB_PATH=/home/pi/cinfobot/data/cinfobot.db"
+# Add announcement directory
+Environment="ANNOUNCEMENTS_DIR=/home/pi/cinfobot/data/announcements"
+# Add camera servos config
+Environment="CAMERA_SERVOS_ENABLED=true"
+Environment="CAMERA_SERVO_PIN_PAN=12"
+Environment="CAMERA_SERVO_PIN_TILT=13"
+# Add message queue settings for speech events
+Environment="MESSAGE_QUEUE_ENABLED=true"
+Environment="MESSAGE_QUEUE_PORT=5672"
+Environment="MESSAGE_QUEUE_HOST=localhost"
+# Add face recognition settings
+Environment="FACE_RECOGNITION_ENABLED=true"
+Environment="FACE_RECOGNITION_MODEL=hog"  # or "cnn" for better accuracy but slower
+Environment="FACE_DATABASE_PATH=/home/pi/cinfobot/data/faces"
+# Add temperature sensor settings
+Environment="TEMPERATURE_SENSOR_ENABLED=true"
+Environment="TEMPERATURE_SENSOR_PIN=4"
+Environment="TEMPERATURE_SENSOR_MODEL=DHT22"  # or "DHT11" depending on your hardware
+# Add inactivity timeout for announcements (in seconds)
+Environment="INACTIVITY_TIMEOUT=5"
+# Give the service access to GPIO pins, I2C, and video for sensor reading and camera control
+SupplementaryGroups=gpio i2c video
+# Higher priority for better responsiveness
+Nice=-10
+CPUSchedulingPolicy=fifo
+CPUSchedulingPriority=99
+
+[Install]
+WantedBy=multi-user.target

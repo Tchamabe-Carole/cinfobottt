@@ -1,0 +1,38 @@
+[
+  {
+    "id": "emergency_1751235946",
+    "message": "Emergency assistance needed at the building.",
+    "timestamp": "2025-06-29T23:25:46.164843",
+    "resolved": false
+  },
+  {
+    "id": "emergency_1751236169",
+    "message": "Emergency assistance needed at the building.",
+    "timestamp": "2025-06-29T23:29:29.960171",
+    "resolved": false
+  },
+  {
+    "id": "emergency_1751255939",
+    "message": "Emergency assistance needed at the building.",
+    "timestamp": "2025-06-30T04:58:59.717133",
+    "resolved": false
+  },
+  {
+    "id": "emergency_1751274852",
+    "message": "Emergency assistance needed at the building.",
+    "timestamp": "2025-06-30T10:14:12.379416",
+    "resolved": false
+  },
+  {
+    "id": "emergency_1751275329",
+    "message": "Emergency assistance needed at the building.",
+    "timestamp": "2025-06-30T10:22:09.769659",
+    "resolved": false
+  },
+  {
+    "id": "emergency_1751276928",
+    "message": "Emergency assistance needed at the building.",
+    "timestamp": "2025-06-30T10:48:48.938491",
+    "resolved": false
+  }
+]

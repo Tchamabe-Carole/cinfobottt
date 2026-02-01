@@ -1,0 +1,219 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add this for screen-off mode */
+html.screen-off {
+  background: #000000;
+}
+
+html.screen-off body {
+  visibility: hidden;
+}
+
+/* Add animations for the speech waves */
+@keyframes wave {
+  0% {
+    height: 5px;
+  }
+  100% {
+    height: 30px;
+  }
+}
+
+/* Add animations for talking mouth */
+@keyframes talking {
+  0% {
+    width: 8px;
+    height: 2px;
+  }
+  50% {
+    width: 15px;
+    height: 5px;
+  }
+  100% {
+    width: 12px;
+    height: 2px;
+  }
+}
+
+/* Add animations for floating particles */
+@keyframes float {
+  0% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(-10px) translateX(5px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.5;
+  }
+}
+
+/* Add animations for fade in effect */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom animation for talking */
+.animate-talking {
+  animation: talking 0.3s infinite ease-in-out;
+}
+
+/* Improved color scheme - NO YELLOW */
+:root {
+  --bot-primary: #3b82f6;
+  --bot-secondary: #818cf8;
+  --bot-accent: #8b5cf6;
+  --bot-success: #10b981;
+  --bot-warning: #6b7280; /* Changed from yellow to gray */
+  --bot-error: #ef4444;
+  --bot-bg-light: #f8fafc;
+  --bot-bg-dark: #0f172a;
+}
+
+/* Light theme - clean white background */
+.light {
+  --background: 255 255 255; /* pure white */
+  --foreground: 0 0 0; /* black text */
+  --card: 255 255 255; /* white cards */
+  --card-foreground: 0 0 0; /* black text on cards */
+  --popover: 255 255 255; /* white popovers */
+  --popover-foreground: 0 0 0; /* black text */
+  --primary: 59 130 246; /* blue-500 */
+  --primary-foreground: 255 255 255; /* white text on primary */
+  --secondary: 241 245 249; /* slate-100 */
+  --secondary-foreground: 15 23 42; /* slate-900 */
+  --muted: 241 245 249; /* slate-100 */
+  --muted-foreground: 100 116 139; /* slate-500 */
+  --accent: 241 245 249; /* slate-100 */
+  --accent-foreground: 15 23 42; /* slate-900 */
+  --destructive: 239 68 68; /* red-500 */
+  --destructive-foreground: 255 255 255; /* white */
+  --border: 226 232 240; /* slate-200 */
+  --input: 226 232 240; /* slate-200 */
+  --ring: 59 130 246; /* blue-500 */
+}
+
+/* Dark theme with grey colors */
+.dark {
+  --background: 15 23 42; /* slate-900 */
+  --foreground: 248 250 252; /* slate-50 */
+  --card: 30 41 59; /* slate-800 */
+  --card-foreground: 248 250 252; /* slate-50 */
+  --popover: 15 23 42; /* slate-900 */
+  --popover-foreground: 248 250 252; /* slate-50 */
+  --primary: 59 130 246; /* blue-500 */
+  --primary-foreground: 248 250 252; /* slate-50 */
+  --secondary: 51 65 85; /* slate-700 */
+  --secondary-foreground: 248 250 252; /* slate-50 */
+  --muted: 51 65 85; /* slate-700 */
+  --muted-foreground: 148 163 184; /* slate-400 */
+  --accent: 51 65 85; /* slate-700 */
+  --accent-foreground: 248 250 252; /* slate-50 */
+  --destructive: 239 68 68; /* red-500 */
+  --destructive-foreground: 248 250 252; /* slate-50 */
+  --border: 51 65 85; /* slate-700 */
+  --input: 51 65 85; /* slate-700 */
+  --ring: 59 130 246; /* blue-500 */
+  
+  --bot-primary: #60a5fa;
+  --bot-secondary: #a5b4fc;
+  --bot-accent: #a78bfa;
+  --bot-success: #34d399;
+  --bot-warning: #9ca3af; /* Changed from yellow to gray */
+  --bot-error: #f87171;
+  --bot-bg-light: #1e293b;
+  --bot-bg-dark: #0f172a;
+}
+
+/* Force clean white background for light theme */
+body, html {
+  background-color: white !important;
+}
+
+.light {
+  background-color: white !important;
+}
+
+.light .bg-white {
+  background-color: white !important;
+}
+
+.light .bg-background {
+  background-color: white !important;
+}
+
+/* Ensure all text is black in light theme */
+.light, .light * {
+  color: black !important;
+}
+
+.light .text-white {
+  color: black !important;
+}
+
+.light .dark\:text-white {
+  color: black !important;
+}
+
+/* Exception for elements that should stay white (like header text) */
+.bg-gradient-to-r.from-blue-600.to-blue-700 * {
+  color: white !important;
+}
+
+.bg-blue-500 *, .bg-blue-600 *, .bg-blue-700 * {
+  color: white !important;
+}
+
+/* Remove any yellow colors globally */
+.text-yellow-400, .text-yellow-500, .text-yellow-600, .bg-yellow-100, .bg-yellow-200, .bg-yellow-400, .bg-yellow-500 {
+  color: #6b7280 !important; /* Use gray instead */
+  background-color: #f3f4f6 !important; /* Use light gray background */
+}
+
+.border-yellow-200, .border-yellow-400 {
+  border-color: #d1d5db !important; /* Use gray border */
+}
+
+/* Accessibility improvements */
+:focus-visible {
+  outline: 2px solid var(--bot-primary);
+  outline-offset: 2px;
+}
+
+/* Voice wave animation enhancement */
+@keyframes voiceWave {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(3); }
+}
+
+.voice-wave {
+  animation: voiceWave 0.5s ease-in-out infinite;
+}
+
+/* Gesture indicator animation */
+@keyframes gestureGlow {
+  0% { box-shadow: 0 0 5px rgba(100, 116, 139, 0.5); }
+  50% { box-shadow: 0 0 20px rgba(100, 116, 139, 0.8), 0 0 30px rgba(100, 116, 139, 0.6); }
+  100% { box-shadow: 0 0 5px rgba(100, 116, 139, 0.5); }
+}
+
+.gesture-active {
+  animation: gestureGlow 2s ease-in-out infinite;
+}

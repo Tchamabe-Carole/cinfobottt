@@ -1,0 +1,33 @@
+{
+    "sensors": {
+        "dht11": {
+            "pin": 4,
+            "enabled": true
+        },
+        "proximity": {
+            "i2c_address": 41,
+            "detection_distance": 200,
+            "enabled": true
+        }
+    },
+    "camera": {
+        "enabled": true,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "speech": {
+        "enabled": true,
+        "voice_rate": 150,
+        "voice_volume": 0.8,
+        "language": "en"
+    },
+    "display": {
+        "screen_timeout": 30,
+        "brightness": 100
+    },
+    "system": {
+        "debug": false,
+        "log_level": "INFO"
+    }
+}
